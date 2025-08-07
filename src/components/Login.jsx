@@ -7,7 +7,7 @@ import {
   Loader2, Shield, Zap, ArrowRight, Star 
 } from 'lucide-react';
 
-axios.defaults.withCredentials = true;
+axios.defaults.withCredentials = true; //hola que tal bb
 
 export default function Login() {
   const [email, setEmail] = useState('');
